@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import ProductCard from "../Product-layout/ProductCard";
-import productsData from "../../data/products";
+import productsData from "../../Data/Products";
 
 const categories = ["All", ...new Set(productsData.map((p) => p.category))];
 
